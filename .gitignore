@@ -1,0 +1,13 @@
+# brooklynkennedy local ignores (f0e1d8)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.mypy_cache/
+*.log
+.coverage
+coverage.xml
